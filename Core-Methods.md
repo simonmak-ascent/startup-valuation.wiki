@@ -169,16 +169,16 @@ The library's test suite validates this against the textbook example (see `tests
 ### 13. References and Related Pages
 
 - **Textbook:** Startup Valuation, Chapter 3, Section 3.1 — Scorecard Method
-- **API:** [`scorecard_valuation()`](https://simonplmak-cloud.github.io/startup-valuation/api/core/#startup_valuation.core.scorecard_valuation)
-- **Source:** [`core.py:11-59`](https://github.com/simonplmak-cloud/startup-valuation/blob/main/src/startup_valuation/core.py#L11)
-- **Test:** [`tests/test_core.py:15-21`](https://github.com/simonplmak-cloud/startup-valuation/blob/main/tests/test_core.py#L15)
-- **Next:** [Berkus Method](#berkus-method) | [Advanced Methods](Advanced-Methods)
+- **API:** [`scorecard_valuation()`](https://simonmak-ascent.github.io/startup-valuation/api/core/#startup_valuation.core.scorecard_valuation)
+- **Source:** [`core.py:11-59`](https://github.com/simonmak-ascent/startup-valuation/blob/main/src/startup_valuation/core.py#L11)
+- **Test:** [`tests/test_core.py:15-21`](https://github.com/simonmak-ascent/startup-valuation/blob/main/tests/test_core.py#L15)
+- **Next:** [Berkus Method](#berkus-method) | [Advanced Methods](https://github.com/simonmak-ascent/startup-valuation/blob/main/docs/api/advanced.md)
 
 ---
 
 ## Berkus Method
 
-> *Full derivation coming in Phase 2. See [API docs](https://simonplmak-cloud.github.io/startup-valuation/api/core/#startup_valuation.core.berkus_valuation) for the Python interface.*
+> *Full derivation coming in Phase 2. See [API docs](https://simonmak-ascent.github.io/startup-valuation/api/core/#startup_valuation.core.berkus_valuation) for the Python interface.*
 
 The Berkus Method assigns dollar values to five key risk-reduction milestones: Sound Idea, Prototype, Quality Management Team, Strategic Relationships, and Product Rollout/Sales. The valuation is the sum of the values achieved.
 
@@ -188,7 +188,7 @@ $$V = \sum_{i=1}^{5} \text{Value}_i$$
 
 ## Risk Factor Summation
 
-> *Full derivation coming in Phase 2. See [API docs](https://simonplmak-cloud.github.io/startup-valuation/api/core/#startup_valuation.core.risk_factor_summation) for the Python interface.*
+> *Full derivation coming in Phase 2. See [API docs](https://simonmak-ascent.github.io/startup-valuation/api/core/#startup_valuation.core.risk_factor_summation) for the Python interface.*
 
 The Risk Factor Summation method starts with a baseline valuation and adjusts up or down for each of 12 risk factors.
 
@@ -198,7 +198,7 @@ $$V = V_{base} \times \left(1 + \sum_{i=1}^{12} \Delta_i\right)$$
 
 ## VC Method
 
-> *Full derivation coming in Phase 2. See [API docs](https://simonplmak-cloud.github.io/startup-valuation/api/core/#startup_valuation.core.vc_method_post_money) for the Python interface.*
+> *Full derivation coming in Phase 2. See [API docs](https://simonmak-ascent.github.io/startup-valuation/api/core/#startup_valuation.core.vc_method_post_money) for the Python interface.*
 
 The Venture Capital Method works backward from an expected exit value, discounting for the target return rate and accounting for dilution.
 

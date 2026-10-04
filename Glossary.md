@@ -80,4 +80,4 @@
 
 ---
 
-*See [Notation](https://github.com/simonplmak-cloud/startup-valuation/blob/main/docs/notation.md) for the canonical symbol table mapping mathematics to code.*
+*See [Notation](https://github.com/simonmak-ascent/startup-valuation/blob/main/docs/notation.md) for the canonical symbol table mapping mathematics to code.*
